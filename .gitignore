@@ -1,0 +1,10 @@
+data/
+outputs/*.tif
+outputs/*.rds
+outputs/*.gpkg
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.DS_Store
+Thumbs.db
