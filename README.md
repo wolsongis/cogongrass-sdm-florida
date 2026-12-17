@@ -33,12 +33,14 @@ Which environmental and anthropogenic factors best explain where cogongrass occu
 
 ## Results
 
-| Metric | Value |
+Results below are from the original course analysis, described in the [course report](docs/GeoAI_Final_Report.pdf) (GIS4123C, Spring 2026). That run used non-nested spatial CV, without spatial thinning, and with pseudo-absences restricted to vegetated land cover only. The scripts in `R/` implement the revised pipeline described under Methods; results will be updated after rerunning it.
+
+| Metric | Original run |
 |---|---|
-| Spatial CV AUC (mean ± SD) | _fill from `outputs/metrics.csv`_ |
-| Presence cells | _fill_ |
-| Background points | _fill_ |
-| Top predictors | _fill from `outputs/variable_importance.csv`_ |
+| Spatial CV AUC | 0.771 |
+| Occurrence records | 1,138 |
+| Final predictors | 12 |
+| Top predictors | Land cover, isothermality (bio3), mean diurnal range (bio2), annual precipitation (bio12) |
 
 ![Variable importance](figures/variable_importance.png)
 
